@@ -1,0 +1,12 @@
+__pycache__/
+*.o
+*.so
+*.pyc
+.DS_Store
+*.log
+*.npz
+*.mlir
+*.prototxt
+*.keras
+sample_asl
+sample_asl_xyz

@@ -1,0 +1,26 @@
+Cmdbuf1: layer_id, tensor_name, inGroup, ignore, gaddr, g_shape, lg_idx_slice, laddr, qtype, qscale. 
+0 keras_tensor_56StatefulPartitionedCall/sequential_1_1/conv1d_2_1/convolution/ExpandDims:0_Unsqueeze_bf16 false false 0 1,30,108,1 x x bf16 1.000000
+2 StatefulPartitionedCall/sequential_1_1/conv1d_2_1/convolution__9:0_Transpose false false 6480 1,108,1,30 x x bf16 1.000000
+3 StatefulPartitionedCall/sequential_1_1/conv1d_2_1/convolution:0_Conv false false 0 1,64,1,28 x x bf16 1.000000
+5 StatefulPartitionedCall/sequential_1_1/conv1d_2_1/Relu:0_Relu false false 3584 1,64,28,1 x x bf16 1.000000
+6 StatefulPartitionedCall/sequential_1_1/batch_normalization_3_1/batchnorm/mul_1:0_Mul false false 0 1,64,28,1 x x bf16 1.000000
+7 StatefulPartitionedCall/sequential_1_1/batch_normalization_3_1/batchnorm/add_1:0_Add false false 3584 1,64,28,1 x x bf16 1.000000
+9 load_StatefulPartitionedCall/sequential_1_1/max_pooling1d_1_1/MaxPool1d/ExpandDims:0_Unsqueeze true false x 1,64,1,28 0,1,0,1 8192 bf16 1.000000
+10 StatefulPartitionedCall/sequential_1_1/max_pooling1d_1_1/MaxPool1d:0_MaxPool true false x 1,64,1,14 0,1,0,1 16384 bf16 1.000000
+11 load_StatefulPartitionedCall/sequential_1_1/conv1d_3_1/convolution:0_Conv_filter_reordered true true x x x x x x
+12 StatefulPartitionedCall/sequential_1_1/conv1d_3_1/convolution:0_Conv true false x 1,128,1,12 0,1,0,1 12288 bf16 1.000000
+13 StatefulPartitionedCall/sequential_1_1/conv1d_3_1/convolution:0_Conv true true x x x x x x
+15 StatefulPartitionedCall/sequential_1_1/conv1d_3_1/Relu:0_Relu false false 3072 1,128,12,1 x x bf16 1.000000
+16 StatefulPartitionedCall/sequential_1_1/batch_normalization_4_1/batchnorm/mul_1:0_Mul false false 0 1,128,12,1 x x bf16 1.000000
+17 load_StatefulPartitionedCall/sequential_1_1/batch_normalization_4_1/batchnorm/mul_1:0_Mul true false x 1,128,12,1 0,1,0,12 4096 bf16 1.000000
+18 load_StatefulPartitionedCall/sequential_1_1/batch_normalization_4_1/batchnorm/add_1:0_Add_filter_reordered true true x x x x x x
+19 load_StatefulPartitionedCall/sequential_1_1/batch_normalization_4_1/batchnorm/add_1:0_Add_bias_reordered true true x x x x x x
+20 StatefulPartitionedCall/sequential_1_1/batch_normalization_4_1/batchnorm/add_1:0_Add true false x 1,128,12,1 0,1,0,12 0 bf16 1.000000
+21 StatefulPartitionedCall/sequential_1_1/global_average_pooling1d_1_1/Mean:0_GlobalAveragePool true false x 1,128,1,1 0,1,0,1 12288 bf16 1.000000
+22 StatefulPartitionedCall/sequential_1_1/global_average_pooling1d_1_1/Mean:0_GlobalAveragePool true true x x x x x x
+24 StatefulPartitionedCall/sequential_1_1/dense_2_1/Relu:0_Relu false false 0 1,128,1,1 x x bf16 1.000000
+25 StatefulPartitionedCall/sequential_1_1/batch_normalization_5_1/batchnorm/mul_1:0_Mul false false 256 1,128,1,1 x x bf16 1.000000
+26 StatefulPartitionedCall/sequential_1_1/batch_normalization_5_1/batchnorm/add_1:0_Add false false 0 1,128,1,1 x x bf16 1.000000
+27 StatefulPartitionedCall/sequential_1_1/dense_3_1/BiasAdd:0_Gemm false false 256 1,57,1,1 x x bf16 1.000000
+28 output_0_Softmax false false 0 1,57,1,1 x x bf16 1.000000
+29 output_0_Softmax_f32 false false 4398046511104 1,57,1,1 x x fp32 1.000000
